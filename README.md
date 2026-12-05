@@ -98,7 +98,11 @@ Status do deploy: `RuntimeSuccessful`, 1 instância, 0 falhas. Custo: **R$ 0** (
 
 ## Print do processo
 
-As capturas do enunciado e da arquitetura DIO ficam em `docs/`: diagrama `Gerador-Boleto` → `Validar-Boleto` → `Salvar boleto`. Neste projeto as duas primeiras funções foram implementadas.
+Diagrama do desafio (enunciado DIO) — `Gerador-Boleto` e `Validar-Boleto` implementados; `Salvar boleto` fora de escopo:
+
+![Diagrama do desafio](docs/image.png)
+
+![Arquitetura DIO](docs/image-2.png)
 
 ## Referências
 
